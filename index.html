@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IITA Computer Institute Nautanwa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fb;
+}
+
+/* NAVBAR */
+
+nav{
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav h2{
+color:#1a73e8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+
+height:90vh;
+background:linear-gradient(120deg,#1a73e8,#6a11cb);
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+opacity:.9;
+}
+
+.btn{
+
+margin-top:25px;
+display:inline-block;
+padding:12px 30px;
+background:#ff9800;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+transition:.3s;
+
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* SECTION */
+
+section{
+padding:80px 10%;
+text-align:center;
+}
+
+section h2{
+font-size:32px;
+margin-bottom:20px;
+color:#333;
+}
+
+/* COURSES */
+
+.course-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.course{
+
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+transition:.3s;
+
+}
+
+.course:hover{
+transform:translateY(-8px);
+}
+
+.course h3{
+color:#1a73e8;
+margin-bottom:10px;
+}
+
+/* FACILITIES */
+
+.facilities{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.facility{
+
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+
+}
+
+.facility span{
+font-size:40px;
+}
+
+/* CONTACT */
+
+.contact{
+background:linear-gradient(120deg,#6a11cb,#1a73e8);
+color:white;
+border-radius:15px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:white;
+margin-top:50px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:32px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<h2>IITA Institute</h2>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#facility">Facilities</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h1>IITA Computer Institute</h1>
+
+<p>Professional Computer Education in Nautanwa</p>
+
+<a href="#courses" class="btn">Explore Courses</a>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Us</h2>
+
+<p>
+
+IITA Computer Institute Nautanwa provides professional computer training for students who want to build their career in the digital world. Our goal is to make students skilled with practical knowledge.
+
+</p>
+
+</section>
+
+
+<!-- COURSES -->
+
+<section id="courses">
+
+<h2>Our Courses</h2>
+
+<div class="course-grid">
+
+<div class="course">
+<h3>CCC</h3>
+<p>Basic computer knowledge approved course.</p>
+</div>
+
+<div class="course">
+<h3>DCA</h3>
+<p>Diploma in Computer Applications.</p>
+</div>
+
+<div class="course">
+<h3>ADCA</h3>
+<p>Advanced diploma for professional skills.</p>
+</div>
+
+<div class="course">
+<h3>Python</h3>
+<p>Learn programming and automation.</p>
+</div>
+
+<div class="course">
+<h3>Tally + GST</h3>
+<p>Accounting software training.</p>
+</div>
+
+<div class="course">
+<h3>Basic Computer</h3>
+<p>Learn computer fundamentals.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FACILITIES -->
+
+<section id="facility">
+
+<h2>Our Facilities</h2>
+
+<div class="facilities">
+
+<div class="facility">
+<span>💻</span>
+<p>1 Computer - 1 Student</p>
+</div>
+
+<div class="facility">
+<span>❄️</span>
+<p>AC Classrooms</p>
+</div>
+
+<div class="facility">
+<span>🔋</span>
+<p>Power Backup</p>
+</div>
+
+<div class="facility">
+<span>👨‍🏫</span>
+<p>Experienced Teachers</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2>Contact Us</h2>
+
+<p>📍 Near Police Station, Nautanwa Maharajganj</p>
+
+<p>📞 +91 XXXXX XXXXX</p>
+
+<p>✉ info@iitainstitute.com</p>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 IITA Computer Institute Nautanwa</p>
+
+</footer>
+
+
+</body>
+</html>
